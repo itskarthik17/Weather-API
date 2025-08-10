@@ -10,7 +10,7 @@ function App() {
   const fetchWeather = async () => {
     if (!city.trim()) return;
     try {
-      const res = await axios.get(`http://localhost:5000/api/fetch/${city}`);
+      const res = await axios.get(`https://weather-api-tvm6.onrender.com/api/fetch/${city}`);
       console.log(res);
       if (!res.statusText) {
         throw new Error("City not found or server error");
