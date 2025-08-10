@@ -12,9 +12,7 @@ function App() {
     try {
       const res = await axios.get(`https://weather-api-backend-2w8k.onrender.com/api/fetch/${city}`);
       console.log(res);
-      if (!res.statusText) {
-        throw new Error("City not found or server error");
-      }
+      
       const data = res.data;
       setWeather(data);
       setError("");
